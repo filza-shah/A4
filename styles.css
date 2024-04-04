@@ -1,0 +1,23 @@
+#pool-table {
+    width: 600px;
+    height: 300px;
+    background-color:;
+    position: relative;
+}
+
+#cue-ball {
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 140px;
+    left: 290px;
+    cursor: pointer;
+}
+
+.shot-line {
+    stroke: white;
+    stroke-width: 3px;
+    stroke-linecap: round;
+}

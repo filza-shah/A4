@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF8">
+    <title>Ex - Pool Game </title>
+    <link rel="stylesheet" type="text/css" href="css/game-layout.css"/>
+ 
+</head>
+
+<body class="bginfo" >
+    <div class="container">
+        <h1 >Welcome to the Pool Game</h1>
+        <form id="playerForm">
+            <input type="text" id="player1Name" placeholder="Enter Player 1's name">
+            <br>
+            <input type="text" id="player2Name" placeholder="Enter Player 2's name">
+            <br>
+            <input type="submit" value="Start Game">
+        </form>
+    </div>
+
+    <script>
+        // Add event listener for form submission
+        document.getElementById('playerForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent default form submission
+            var player1Name = document.getElementById('player1Name').value;
+            var player2Name = document.getElementById('player2Name').value;
+            if (player1Name.trim() === '' || player2Name.trim() === '') {
+                alert('Please enter both players\' names');
+                return;
+            }
+            // Redirect to the game page with the player names as query parameters
+            window.location.href = 'poolgame.html?player1Name=' + player1Name + '&player2Name=' + player2Name;
+        });
+    </script>
+
+</body>
+</html>
